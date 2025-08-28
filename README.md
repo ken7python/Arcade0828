@@ -1,7 +1,7 @@
  
 
 
-> このページを開く [https://ken7python.github.io/arcade0828/](https://ken7python.github.io/arcade0828/)
+> このページを開く [https://kencode.tech/arcade0828/](https://ken7python.github.io/arcade0828/)
 
 ## 拡張機能として使用
 
